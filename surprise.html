@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>حاجة حلوة عشان جنى</title>
+    <meta name="claude:search" content="A personal Arabic-language surprise page, right-to-left, styled with Tailwind and elegant Arabic fonts. Meant to be opened on a phone and read as a gift or message. Similar to a digital greeting card.">
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <!-- تحميل خطوط عربية أنيقة من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        amiri: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        nightCrimson: '#1a050d',
+                        velvetWine: '#3b0719',
+                        roseGlow: '#fb7185',
+                        goldShimmer: '#fbbf24',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تنسيقات الخلفية الليلية الساحرة والتأثيرات البصرية */
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: radial-gradient(circle at 50% 15%, #4c0519 0%, #240410 48%, #0f0207 100%);
+            overflow-x: hidden;
+            min-height: 100vh;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            color: #fff1f2;
+        }
+
+        .font-poetic {
+            font-family: 'Amiri', serif;
+        }
+
+        /* كانفاس النجوم والألعاب النارية والبتلات */
+        #magic-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .main-stage {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* نبض القلب الكريستالي */
+        @keyframes crystalBeat {
+            0%, 100% { transform: scale(1); filter: drop-shadow(0 0 18px rgba(244, 63, 94, 0.55)); }
+            14% { transform: scale(1.13); filter: drop-shadow(0 0 32px rgba(251, 113, 133, 0.9)); }
+            28% { transform: scale(1.03); }
+            42% { transform: scale(1.17); filter: drop-shadow(0 0 40px rgba(251, 191, 36, 0.75)); }
+            70% { transform: scale(1); }
+        }
+
+        .animate-crystal-beat {
+            animation: crystalBeat 2.3s infinite ease-in-out;
+        }
+
+        /* طفو ناعم */
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-9px); }
+        }
+
+        .animate-gentle-float {
+            animation: gentleFloat 3.6s infinite ease-in-out;
+        }
+
+        /* انتقالات المراحل */
+        .stage-panel {
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .stage-hidden {
+            opacity: 0;
+            transform: translateY(28px) scale(0.95);
+            pointer-events: none;
+            position: absolute;
+            visibility: hidden;
+        }
+
+        .stage-visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            pointer-events: auto;
+            position: relative;
+            visibility: visible;
+        }
+
+        /* البطاقات الزجاجية الفاخرة */
+        .glass-luxury {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 228, 230, 0.05) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(253, 164, 175, 0.28);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+        }
+
+        /* زر ذهبي وردي متوهج */
+        .btn-glow {
+            background: linear-gradient(135deg, #f43f5e 0%, #be123c 55%, #9f1239 100%);
+            border: 1px solid rgba(253, 230, 138, 0.55);
+            box-shadow: 0 10px 28px -4px rgba(244, 63, 94, 0.6), 0 0 18px rgba(251, 191, 36, 0.25);
+            transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .btn-glow:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 14px 34px -4px rgba(244, 63, 94, 0.8), 0 0 26px rgba(251, 191, 36, 0.45);
+        }
+
+        .btn-glow:active {
+            transform: translateY(1px) scale(0.97);
+        }
+
+        /* تصميم الظرف الملكي والختم الشمعي */
+        .envelope-box {
+            background: linear-gradient(160deg, #881337 0%, #4c0519 100%);
+            border: 1.5px solid rgba(251, 191, 36, 0.45);
+            box-shadow: 0 22px 45px rgba(0, 0, 0, 0.65);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        .wax-seal {
+            background: radial-gradient(circle at 35% 35%, #fde68a 0%, #f59e0b 55%, #b45309 100%);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5), inset 0 2px 4px rgba(255, 255, 255, 0.7);
+            transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .wax-seal.cracked {
+            transform: scale(1.6) rotate(25deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* بطاقات القلب ثلاثية الأبعاد */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+
+        .flip-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.75s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-style: preserve-3d;
+        }
+
+        .flip-card.is-flipped .flip-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flip-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .flip-back {
+            transform: rotateY(180deg);
+            background: linear-gradient(145deg, #be123c 0%, #881337 100%);
+            border: 1.5px solid rgba(253, 230, 138, 0.55);
+        }
+
+        /* كانفاس المسح السحري (Scratch Card) */
+        #scratch-canvas {
+            touch-action: none;
+            cursor: grab;
+        }
+        #scratch-canvas:active {
+            cursor: grabbing;
+        }
+
+        /* توهج الذروة الختامية */
+        @keyframes auraPulse {
+            0%, 100% {
+                box-shadow: 0 0 30px rgba(244, 63, 94, 0.35), 0 0 65px rgba(251, 191, 36, 0.2), inset 0 0 25px rgba(255, 228, 230, 0.12);
+            }
+            50% {
+                box-shadow: 0 0 50px rgba(244, 63, 94, 0.6), 0 0 90px rgba(251, 191, 36, 0.35), inset 0 0 35px rgba(255, 228, 230, 0.22);
+            }
+        }
+
+        .finale-aura {
+            animation: auraPulse 3.2s infinite ease-in-out;
+        }
+
+        /* قلوب طائرة عند الضغط */
+        @keyframes floatHeartUp {
+            0% {
+                opacity: 1;
+                transform: translateY(0) scale(0.7) rotate(0deg);
+            }
+            50% {
+                opacity: 0.95;
+                transform: translateY(-150px) scale(1.25) rotate(14deg);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-310px) scale(0.85) rotate(-14deg);
+            }
+        }
+
+        .click-burst-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 60;
+            animation: floatHeartUp 1.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="flex flex-col justify-between min-h-screen relative">
+
+    <!-- كانفاس النجوم والبتلات والألعاب النارية -->
+    <canvas id="magic-canvas"></canvas>
+
+    <!-- الشريط العلوي -->
+    <header class="relative z-20 w-full max-w-4xl mx-auto px-4 pt-5 flex items-center justify-between">
+        <!-- مؤشر خطوات المفاجأة -->
+        <div class="flex items-center gap-2.5 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-rose-300/25">
+            <span class="text-xs font-bold text-rose-200">مفاجأة جنى</span>
+            <div class="flex items-center gap-1.5" id="stage-dots">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-300 shadow-[0_0_8px_#fde047] transition-all duration-300"></span>
+                <span class="w-2 h-2 rounded-full bg-white/25 transition-all duration-300"></span>
+                <span class="w-2 h-2 rounded-full bg-white/25 transition-all duration-300"></span>
+                <span class="w-2 h-2 rounded-full bg-white/25 transition-all duration-300"></span>
+                <span class="w-2 h-2 rounded-full bg-white/25 transition-all duration-300"></span>
+            </div>
+        </div>
+
+        <!-- زر التحكم في الموسيقى -->
+        <button id="audio-btn" aria-label="الصوت" class="flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-rose-300/25 text-rose-100 text-xs font-bold transition-all active:scale-95 cursor-pointer">
+            <span id="audio-icon" class="text-sm">🔊</span>
+            <span id="audio-text">الصوت شغال</span>
+        </button>
+    </header>
+
+    <!-- المسرح الرئيسي -->
+    <main class="main-stage flex-grow flex items-center justify-center px-4 py-6 w-full max-w-3xl mx-auto">
+
+        <!-- ==================== المرحلة 1: شاشة البداية والقلب الكريستالي ==================== -->
+        <section id="stage-1" class="stage-panel stage-visible w-full text-center flex flex-col items-center">
+            <div class="inline-block px-4 py-1 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-200 text-xs sm:text-sm font-semibold mb-4">
+                حاجة معمولالك مخصوص من القلب
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl font-black text-white mb-3 tracking-tight">
+                منورة الدنيا يا <span class="text-transparent bg-clip-text bg-gradient-to-l from-rose-300 via-amber-200 to-rose-400">جنى</span>
+            </h1>
+
+            <p class="text-rose-200/85 text-base sm:text-lg max-w-md mx-auto mb-8 leading-relaxed">
+                في مفاجآت حلوة مستنياكي جوا القلب ده جاهزة تشوفي أول واحدة
+            </p>
+
+            <!-- القلب التفاعلي الكريستالي -->
+            <button id="btn-start" class="group relative flex flex-col items-center justify-center p-7 sm:p-9 rounded-3xl glass-luxury hover:border-amber-300/50 transition-all duration-300 cursor-pointer focus:outline-none">
+                <div class="relative animate-crystal-beat mb-5">
+                    <svg class="w-32 h-32 sm:w-40 sm:h-40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="crystalHeart" x1="15" y1="10" x2="85" y2="90" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#fda4af"/>
+                                <stop offset="45%" stop-color="#f43f5e"/>
+                                <stop offset="100%" stop-color="#881337"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M50 88.5C50 88.5 10 63.5 10 33.5C10 20.5 20.5 10 33.5 10C41.2 10 47.9 13.8 50 19.6C52.1 13.8 58.8 10 66.5 10C79.5 10 90 20.5 90 33.5C90 63.5 50 88.5 50 88.5Z" fill="url(#crystalHeart)"/>
+                        <path d="M24 23C27 19 32 17 37 17" stroke="white" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+                    </svg>
+                    <span class="absolute inset-0 flex items-center justify-center text-white font-poetic text-3xl sm:text-4xl font-bold pb-2 drop-shadow-md">
+                        جنى
+                    </span>
+                </div>
+
+                <span class="btn-glow text-white font-bold px-8 py-3.5 rounded-full text-base sm:text-lg shadow-xl">
+                    دوسي هنا يا جنى
+                </span>
+            </button>
+        </section>
+
+        <!-- ==================== المرحلة 2: الظرف الملكي والختم الشمعي ==================== -->
+        <section id="stage-2" class="stage-panel stage-hidden w-full max-w-xl mx-auto text-center">
+            <div class="mb-5">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-rose-500/20 border border-rose-300/30 text-rose-200 text-xs font-bold mb-2">
+                    المفاجأة الأولى
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
+                    جواب مقفول بالشمع عشانك
+                </h2>
+            </div>
+
+            <!-- الظرف التفاعلي -->
+            <div id="envelope-container" class="envelope-box rounded-3xl p-6 sm:p-9 relative overflow-hidden cursor-pointer">
+                <!-- واجهة القفل بالشمع -->
+                <div id="envelope-sealed-view" class="py-8 flex flex-col items-center justify-center transition-all duration-500">
+                    <p class="text-rose-200/90 text-sm sm:text-base mb-6">
+                        دوسي على الختم الدهبي عشان تفتحي الجواب وتقري اللي جواه
+                    </p>
+
+                    <button id="btn-break-seal" class="wax-seal w-24 h-24 sm:w-28 sm:h-28 rounded-full flex flex-col items-center justify-center text-amber-950 font-black border-4 border-amber-200/80 cursor-pointer hover:scale-105">
+                        <span class="text-2xl sm:text-3xl">👑</span>
+                        <span class="text-xs sm:text-sm mt-0.5">جنى</span>
+                    </button>
+                </div>
+
+                <!-- محتوى الرسالة بعد فتح الختم -->
+                <div id="envelope-letter-view" class="hidden text-center">
+                    <div class="bg-rose-950/60 border border-amber-300/30 rounded-2xl p-5 sm:p-7 mb-6 shadow-inner">
+                        <p id="typewriter-letter" class="font-poetic text-xl sm:text-2xl text-rose-50 leading-loose min-h-[130px]"></p>
+                    </div>
+
+                    <button id="btn-to-stage-3" class="opacity-0 pointer-events-none transition-all duration-500 btn-glow text-white font-bold px-7 py-3.5 rounded-full text-base sm:text-lg cursor-pointer">
+                        لسه في مفاجأة أحلى دوسي هنا
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== المرحلة 3: بطاقات الحب + كارت المسح الذهبي السحري ==================== -->
+        <section id="stage-3" class="stage-panel stage-hidden w-full max-w-2xl mx-auto text-center">
+            <div class="mb-5">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amber-400/20 border border-amber-300/35 text-amber-200 text-xs font-bold mb-2">
+                    المفاجأة التانية
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
+                    حاجات بحبها فيكي يا جنى
+                </h2>
+                <p class="text-xs sm:text-sm text-rose-200/80 mt-1">
+                    دوسي على الكروت عشان تتقلب وامسحي الكارت الدهبي بإيدك
+                </p>
+            </div>
+
+            <!-- 3 بطاقات قابلة للقلب -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-4 mb-5">
+                <!-- كارت 1 -->
+                <div class="flip-card perspective-1000 h-36 sm:h-40 cursor-pointer" data-item="1">
+                    <div class="flip-inner">
+                        <div class="flip-face glass-luxury hover:border-amber-300/50">
+                            <span class="text-2xl mb-1.5">✨</span>
+                            <h3 class="text-lg font-bold text-white">ضحكتك الحلوة</h3>
+                            <span class="text-xs text-rose-300 mt-1.5">دوسي هنا</span>
+                        </div>
+                        <div class="flip-face flip-back">
+                            <p class="font-poetic text-lg text-white leading-relaxed">
+                                ضحكتك بتخطف قلبي وبتنور يومي كله من أول ثانية
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- كارت 2 -->
+                <div class="flip-card perspective-1000 h-36 sm:h-40 cursor-pointer" data-item="2">
+                    <div class="flip-inner">
+                        <div class="flip-face glass-luxury hover:border-amber-300/50">
+                            <span class="text-2xl mb-1.5">🌸</span>
+                            <h3 class="text-lg font-bold text-white">حنية قلبك</h3>
+                            <span class="text-xs text-rose-300 mt-1.5">دوسي هنا</span>
+                        </div>
+                        <div class="flip-face flip-back">
+                            <p class="font-poetic text-lg text-white leading-relaxed">
+                                طيبتك وروحك الحلوة مفيش زيهم في الدنيا كلها
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- كارت 3 -->
+                <div class="flip-card perspective-1000 h-36 sm:h-40 cursor-pointer" data-item="3">
+                    <div class="flip-inner">
+                        <div class="flip-face glass-luxury hover:border-amber-300/50">
+                            <span class="text-2xl mb-1.5">💫</span>
+                            <h3 class="text-lg font-bold text-white">وجودك معايا</h3>
+                            <span class="text-xs text-rose-300 mt-1.5">دوسي هنا</span>
+                        </div>
+                        <div class="flip-face flip-back">
+                            <p class="font-poetic text-lg text-white leading-relaxed">
+                                وجودك جنبي بيخليني حاسس إني ملكت الدنيا وما فيها
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- كارت المسح السحري الذهبي (Scratch to Reveal) -->
+            <div class="glass-luxury rounded-2xl p-4 sm:p-5 mb-6 max-w-lg mx-auto">
+                <p class="text-xs sm:text-sm font-bold text-amber-200 mb-2.5">
+                    امسحي الطبقة الدهبية بإيدك عشان تشوفي السر المستخبي
+                </p>
+                <div class="relative w-full h-28 sm:h-32 rounded-xl overflow-hidden border border-amber-300/40 bg-gradient-to-r from-rose-900 via-rose-800 to-rose-900 flex items-center justify-center p-4">
+                    <!-- الرسالة المخفية تحت المسح -->
+                    <p class="font-poetic text-xl sm:text-2xl text-amber-200 font-bold leading-relaxed select-none">
+                        إنتي أحلى صدفة وأجمل حكاية حصلتلي في حياتي كلها يا جنى
+                    </p>
+                    <!-- طبقة المسح -->
+                    <canvas id="scratch-canvas" class="absolute inset-0 w-full h-full"></canvas>
+                </div>
+            </div>
+
+            <!-- زر الانتقال للمرحلة الرابعة -->
+            <div id="stage-3-footer" class="transition-all duration-500">
+                <button id="btn-to-stage-4" class="btn-glow text-white font-bold px-8 py-3.5 rounded-full text-base sm:text-lg cursor-pointer">
+                    يلا نشوف المفاجأة اللي بعدها
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== المرحلة 4: مقياس الحب بالضغط المستمر (Hold to Charge) ==================== -->
+        <section id="stage-4" class="stage-panel stage-hidden w-full max-w-lg mx-auto text-center">
+            <div class="glass-luxury rounded-3xl p-6 sm:p-9">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-rose-500/20 border border-rose-300/30 text-rose-200 text-xs font-bold mb-3">
+                    المفاجأة التالتة
+                </span>
+
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-2">
+                    املي قلبي بحبك يا جنى
+                </h2>
+                <p class="text-sm sm:text-base text-rose-200/85 mb-6">
+                    خليكي دايسة ومثبتة إيدك على الزرار لحد ما العداد يوصل مية في المية
+                </p>
+
+                <!-- دائرة تقدم القلب -->
+                <div class="relative w-44 h-44 sm:w-52 sm:h-52 mx-auto mb-6 flex items-center justify-center">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120">
+                        <circle cx="60" cy="60" r="52" stroke="rgba(255,255,255,0.12)" stroke-width="10" fill="none" />
+                        <circle id="charge-ring" cx="60" cy="60" r="52" stroke="url(#ringGrad)" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="326.7" stroke-dashoffset="326.7" />
+                        <defs>
+                            <linearGradient id="ringGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#fb7185"/>
+                                <stop offset="100%" stop-color="#fbbf24"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+
+                    <div class="absolute inset-0 flex flex-col items-center justify-center">
+                        <span id="charge-heart-icon" class="text-4xl sm:text-5xl transition-transform duration-150">❤️</span>
+                        <span id="charge-percent" class="text-xl sm:text-2xl font-black text-amber-200 mt-1">0</span>
+                    </div>
+                </div>
+
+                <!-- زر الضغط المستمر -->
+                <button id="btn-hold-charge" class="btn-glow text-white font-bold px-8 py-4 rounded-full text-base sm:text-lg cursor-pointer active:scale-95 select-none">
+                    خليكي دايسة هنا
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== المرحلة 5: الذروة الاحتفالية المبهرة ==================== -->
+        <section id="stage-5" class="stage-panel stage-hidden w-full max-w-2xl mx-auto text-center">
+            <div class="glass-luxury finale-aura rounded-3xl p-6 sm:p-10 border-2 border-amber-300/50 relative overflow-hidden">
+                <div class="animate-gentle-float mb-3">
+                    <span class="text-5xl sm:text-6xl">💖</span>
+                </div>
+
+                <h2 class="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-l from-rose-300 via-amber-200 to-rose-400 mb-4">
+                    بحبك يا جنى
+                </h2>
+
+                <div class="bg-rose-950/65 border border-rose-300/25 rounded-2xl p-5 sm:p-7 mb-6 shadow-inner">
+                    <p class="font-poetic text-xl sm:text-2xl text-rose-50 leading-loose mb-4">
+                        لو بايدي أجمع كل نجوم السما وأحطها في إيدك مش هتساوي لحظة واحدة من فرحتي وإنتي معايا ربنا يخليكي ليا وميحرمنيش من وجودك أبداً يا أغلى إنسانة في حياتي
+                    </p>
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-200 text-xs sm:text-sm font-bold">
+                        <span>مكانتك في قلبي ملهاش حدود</span>
+                    </div>
+                </div>
+
+                <!-- أزرار التفاعل الختامية -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                    <button id="btn-launch-hearts" class="w-full sm:w-auto btn-glow text-white font-bold px-8 py-4 rounded-full text-base sm:text-lg inline-flex items-center justify-center gap-2.5 cursor-pointer">
+                        <span>ابعتي قلوب</span>
+                        <span id="hearts-counter-pill" class="bg-white/20 text-amber-200 text-xs px-2.5 py-0.5 rounded-full font-extrabold">0</span>
+                    </button>
+
+                    <button id="btn-replay" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-rose-100 border border-rose-300/30 font-bold px-6 py-4 rounded-full text-sm sm:text-base cursor-pointer transition-all active:scale-95">
+                        عيدي المفاجأة من الأول
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- تذييل بسيط بدون أي علامات ترقيم -->
+    <footer class="relative z-10 text-center pb-4 px-4 text-xs text-rose-200/60 font-medium">
+        معمول بكل حب عشان خاطر عيون جنى
+    </footer>
+
+    <script>
+        /**
+         * محرك الموسيقى الرومانسية (Web Audio API)
+         * يولد أوتار بيانو وصندوق موسيقى ناعم بدون الحاجة لأي روابط خارجية
+         */
+        class LoveMusicBox {
+            constructor() {
+                this.ctx = null;
+                this.muted = false;
+            }
+
+            ensureContext() {
+                if (!this.ctx) {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    this.ctx = new AudioCtx();
+                }
+                if (this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+            }
+
+            toggle() {
+                this.muted = !this.muted;
+                return this.muted;
+            }
+
+            playTone(freq, duration = 0.9, delay = 0, vol = 0.11, type = 'sine') {
+                if (this.muted) return;
+                try {
+                    this.ensureContext();
+                    const now = this.ctx.currentTime + delay;
+                    const osc = this.ctx.createOscillator();
+                    const gain = this.ctx.createGain();
+
+                    osc.type = type;
+                    osc.frequency.setValueAtTime(freq, now);
+
+                    gain.gain.setValueAtTime(0.001, now);
+                    gain.gain.exponentialRampToValueAtTime(vol, now + 0.035);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                    osc.connect(gain);
+                    gain.connect(this.ctx.destination);
+
+                    osc.start(now);
+                    osc.stop(now + duration);
+                } catch (e) {}
+            }
+
+            playMagicChord() {
+                // كورد رومانسي حالم
+                this.playTone(523.25, 1.1, 0.00, 0.09); // C5
+                this.playTone(659.25, 1.1, 0.08, 0.09); // E5
+                this.playTone(783.99, 1.2, 0.16, 0.09); // G5
+                this.playTone(987.77, 1.4, 0.24, 0.08); // B5
+            }
+
+            playSealBreak() {
+                this.playTone(440.00, 0.6, 0.00, 0.1);
+                this.playTone(554.37, 0.7, 0.07, 0.1);
+                this.playTone(659.25, 0.9, 0.14, 0.11);
+                this.playTone(880.00, 1.2, 0.21, 0.1);
+            }
+
+            playCardFlip() {
+                this.playTone(659.25, 0.5, 0, 0.08);
+                this.playTone(987.77, 0.7, 0.07, 0.08);
+            }
+
+            playChargeTick(progress) {
+                // تردد يرتفع تدريجياً مع شحن القلب
+                const freq = 350 + (progress * 6.5);
+                this.playTone(freq, 0.25, 0, 0.06, 'triangle');
+            }
+
+            playGrandFinale() {
+                const melody = [523.25, 659.25, 783.99, 1046.50, 1318.51, 1567.98, 2093.00];
+                melody.forEach((f, i) => {
+                    this.playTone(f, 1.6, i * 0.09, 0.1);
+                });
+            }
+
+            playHeartPop() {
+                const notes = [523.25, 659.25, 783.99, 880.00, 1046.50];
+                const pick = notes[Math.floor(Math.random() * notes.length)];
+                this.playTone(pick, 0.45, 0, 0.09);
+            }
+        }
+
+        const musicBox = new LoveMusicBox();
+
+        /**
+         * كانفاس الخلفية الساحرة (نجوم متلألئة، بتلات مضيئة، وألعاب نارية)
+         */
+        const canvas = document.getElementById('magic-canvas');
+        const ctx = canvas.getContext('2d');
+        let cw, ch;
+        let stars = [];
+        let fireflies = [];
+        let fireworks = [];
+        let touchPos = { x: -999, y: -999, active: false };
+
+        function resizeCanvas() {
+            cw = canvas.width = window.innerWidth;
+            ch = canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        window.addEventListener('mousemove', e => {
+            touchPos = { x: e.clientX, y: e.clientY, active: true };
+        });
+
+        window.addEventListener('touchmove', e => {
+            if (e.touches[0]) {
+                touchPos = { x: e.touches[0].clientX, y: e.touches[0].clientY, active: true };
+            }
+        }, { passive: true });
+
+        function initSky() {
+            stars = [];
+            fireflies = [];
+            const starCount = cw < 640 ? 45 : 85;
+            for (let i = 0; i < starCount; i++) {
+                stars.push({
+                    x: Math.random() * cw,
+                    y: Math.random() * ch,
+                    r: 0.6 + Math.random() * 1.6,
+                    alpha: Math.random(),
+                    speed: 0.01 + Math.random() * 0.02
+                });
+            }
+
+            const flyCount = cw < 640 ? 22 : 38;
+            const colors = ['#fda4af', '#fb7185', '#fde68a', '#f43f5e'];
+            for (let i = 0; i < flyCount; i++) {
+                fireflies.push({
+                    x: Math.random() * cw,
+                    y: Math.random() * ch,
+                    size: 6 + Math.random() * 9,
+                    vy: -0.3 - Math.random() * 0.7,
+                    vx: (Math.random() - 0.5) * 0.6,
+                    rot: Math.random() * Math.PI * 2,
+                    vRot: (Math.random() - 0.5) * 0.02,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    alpha: 0.4 + Math.random() * 0.5
+                });
+            }
+        }
+
+        function drawHeart(ctx, x, y, size, color, rot, alpha) {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.rotate(rot);
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            const topH = size * 0.3;
+            ctx.moveTo(0, topH);
+            ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topH);
+            ctx.bezierCurveTo(-size / 2, (size + topH) / 2, 0, (size + topH) / 1.4, 0, size);
+            ctx.bezierCurveTo(0, (size + topH) / 1.4, size / 2, (size + topH) / 2, size / 2, topH);
+            ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topH);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        }
+
+        function launchFireworkBurst(x, y) {
+            const palette = ['#fb7185', '#f43f5e', '#fde047', '#fbbf24', '#fda4af', '#ffffff'];
+            for (let i = 0; i < 65; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 2 + Math.random() * 7.5;
+                fireworks.push({
+                    x, y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    gravity: 0.09,
+                    size: 5 + Math.random() * 8,
+                    color: palette[Math.floor(Math.random() * palette.length)],
+                    alpha: 1,
+                    decay: 0.011 + Math.random() * 0.01,
+                    rot: Math.random() * Math.PI,
+                    isHeart: Math.random() > 0.4
+                });
+            }
+        }
+
+        function renderSky() {
+            ctx.clearRect(0, 0, cw, ch);
+
+            // رسم النجوم المتلألئة
+            stars.forEach(s => {
+                s.alpha += s.speed;
+                if (s.alpha > 1 || s.alpha < 0.15) s.speed *= -1;
+                ctx.save();
+                ctx.globalAlpha = Math.max(0.1, Math.min(1, s.alpha));
+                ctx.fillStyle = '#fffbeb';
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            });
+
+            // رسم القلوب والبتلات الطائرة
+            fireflies.forEach(f => {
+                f.y += f.vy;
+                f.x += f.vx + Math.sin(f.y * 0.015) * 0.25;
+                f.rot += f.vRot;
+
+                if (touchPos.active) {
+                    const dx = f.x - touchPos.x;
+                    const dy = f.y - touchPos.y;
+                    const d = Math.sqrt(dx * dx + dy * dy);
+                    if (d < 110) {
+                        const push = (110 - d) / 110;
+                        f.x += (dx / d) * push * 2.5;
+                        f.y += (dy / d) * push * 2.5;
+                    }
+                }
+
+                if (f.y < -20) {
+                    f.y = ch + 20;
+                    f.x = Math.random() * cw;
+                }
+                if (f.x < -20) f.x = cw + 20;
+                if (f.x > cw + 20) f.x = -20;
+
+                drawHeart(ctx, f.x, f.y, f.size, f.color, f.rot, f.alpha);
+            });
+
+            // رسم الألعاب النارية
+            for (let i = fireworks.length - 1; i >= 0; i--) {
+                const fw = fireworks[i];
+                fw.x += fw.vx;
+                fw.y += fw.vy;
+                fw.vy += fw.gravity;
+                fw.vx *= 0.97;
+                fw.alpha -= fw.decay;
+
+                if (fw.alpha <= 0) {
+                    fireworks.splice(i, 1);
+                    continue;
+                }
+
+                if (fw.isHeart) {
+                    drawHeart(ctx, fw.x, fw.y, fw.size, fw.color, fw.rot, fw.alpha);
+                } else {
+                    ctx.save();
+                    ctx.globalAlpha = fw.alpha;
+                    ctx.fillStyle = fw.color;
+                    ctx.beginPath();
+                    ctx.arc(fw.x, fw.y, fw.size * 0.35, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                }
+            }
+
+            requestAnimationFrame(renderSky);
+        }
+
+        /**
+         * إعداد بطاقة المسح الذهبية (Scratch Card)
+         */
+        function initScratchCard() {
+            const sCanvas = document.getElementById('scratch-canvas');
+            const sCtx = sCanvas.getContext('2d');
+            const rect = sCanvas.parentElement.getBoundingClientRect();
+            sCanvas.width = rect.width || 320;
+            sCanvas.height = rect.height || 120;
+
+            // رسم طبقة ذهبية فاخرة بدون أي علامات ترقيم
+            const grad = sCtx.createLinearGradient(0, 0, sCanvas.width, sCanvas.height);
+            grad.addColorStop(0, '#f59e0b');
+            grad.addColorStop(0.5, '#fde68a');
+            grad.addColorStop(1, '#d97706');
+            sCtx.fillStyle = grad;
+            sCtx.fillRect(0, 0, sCanvas.width, sCanvas.height);
+
+            // نص إرشادي فوق الطبقة الذهبية
+            sCtx.fillStyle = '#78350f';
+            sCtx.font = 'bold 18px Cairo, sans-serif';
+            sCtx.textAlign = 'center';
+            sCtx.textBaseline = 'middle';
+            sCtx.fillText('امسحي هنا يا جنى', sCanvas.width / 2, sCanvas.height / 2);
+
+            let isDrawing = false;
+
+            function scratch(clientX, clientY) {
+                const box = sCanvas.getBoundingClientRect();
+                const x = (clientX - box.left) * (sCanvas.width / box.width);
+                const y = (clientY - box.top) * (sCanvas.height / box.height);
+
+                sCtx.globalCompositeOperation = 'destination-out';
+                sCtx.beginPath();
+                sCtx.arc(x, y, 22, 0, Math.PI * 2);
+                sCtx.fill();
+            }
+
+            sCanvas.addEventListener('mousedown', (e) => {
+                isDrawing = true;
+                scratch(e.clientX, e.clientY);
+            });
+            window.addEventListener('mouseup', () => { isDrawing = false; });
+            sCanvas.addEventListener('mousemove', (e) => {
+                if (!isDrawing) return;
+                scratch(e.clientX, e.clientY);
+            });
+
+            sCanvas.addEventListener('touchstart', (e) => {
+                isDrawing = true;
+                if (e.touches[0]) scratch(e.touches[0].clientX, e.touches[0].clientY);
+            }, { passive: true });
+            sCanvas.addEventListener('touchend', () => { isDrawing = false; });
+            sCanvas.addEventListener('touchmove', (e) => {
+                if (!isDrawing || !e.touches[0]) return;
+                scratch(e.touches[0].clientX, e.touches[0].clientY);
+            }, { passive: true });
+        }
+
+        /**
+         * إدارة الانتقال بين المراحل والتفاعلات
+         */
+        let activeStage = 1;
+
+        function setStageDots(num) {
+            const dots = document.getElementById('stage-dots').children;
+            for (let i = 0; i < dots.length; i++) {
+                if (i < num) {
+                    dots[i].className = 'w-2.5 h-2.5 rounded-full bg-amber-300 shadow-[0_0_8px_#fde047] transition-all duration-300';
+                } else {
+                    dots[i].className = 'w-2 h-2 rounded-full bg-white/25 transition-all duration-300';
+                }
+            }
+        }
+
+        function switchStage(next) {
+            const currEl = document.getElementById(`stage-${activeStage}`);
+            const nextEl = document.getElementById(`stage-${next}`);
+
+            if (currEl) {
+                currEl.classList.remove('stage-visible');
+                currEl.classList.add('stage-hidden');
+            }
+
+            setTimeout(() => {
+                if (nextEl) {
+                    nextEl.classList.remove('stage-hidden');
+                    nextEl.classList.add('stage-visible');
+                }
+                activeStage = next;
+                setStageDots(next);
+                if (next === 3) {
+                    setTimeout(initScratchCard, 80);
+                }
+            }, 300);
+        }
+
+        // تأثير الكتابة التدريجية للجواب المصري (بدون أي علامات ترقيم)
+        function typeEgyptianLetter() {
+            const message = "عارفة يا جنى من يوم ما دخلتي حياتي وكل حاجة فيها بقى ليها طعم تاني إنتي مش بس أجمل بنت شافتها عيني إنتي راحتي وفرحتي وكل حاجة حلوة بتمناها في دنيتي";
+            const target = document.getElementById('typewriter-letter');
+            const nextBtn = document.getElementById('btn-to-stage-3');
+            target.textContent = "";
+            let idx = 0;
+
+            const timer = setInterval(() => {
+                target.textContent += message.charAt(idx);
+                idx++;
+                if (idx >= message.length) {
+                    clearInterval(timer);
+                    nextBtn.classList.remove('opacity-0', 'pointer-events-none');
+                    nextBtn.classList.add('opacity-100');
+                }
+            }, 38);
+        }
+
+        window.onload = function () {
+            initSky();
+            renderSky();
+
+            // زر الصوت
+            const audioBtn = document.getElementById('audio-btn');
+            const audioIcon = document.getElementById('audio-icon');
+            const audioText = document.getElementById('audio-text');
+
+            audioBtn.addEventListener('click', () => {
+                const isMuted = musicBox.toggle();
+                audioIcon.textContent = isMuted ? '🔇' : '🔊';
+                audioText.textContent = isMuted ? 'الصوت مقفول' : 'الصوت شغال';
+                if (!isMuted) musicBox.playHeartPop();
+            });
+
+            // المرحلة 1 -> المرحلة 2
+            document.getElementById('btn-start').addEventListener('click', () => {
+                musicBox.playMagicChord();
+                switchStage(2);
+            });
+
+            // كسر الختم الشمعي في المرحلة 2
+            const btnSeal = document.getElementById('btn-break-seal');
+            const sealedView = document.getElementById('envelope-sealed-view');
+            const letterView = document.getElementById('envelope-letter-view');
+
+            btnSeal.addEventListener('click', () => {
+                musicBox.playSealBreak();
+                btnSeal.classList.add('cracked');
+                launchFireworkBurst(cw / 2, ch / 2);
+
+                setTimeout(() => {
+                    sealedView.classList.add('hidden');
+                    letterView.classList.remove('hidden');
+                    typeEgyptianLetter();
+                }, 480);
+            });
+
+            // المرحلة 2 -> المرحلة 3
+            document.getElementById('btn-to-stage-3').addEventListener('click', () => {
+                musicBox.playMagicChord();
+                switchStage(3);
+            });
+
+            // قلب البطاقات في المرحلة 3
+            document.querySelectorAll('.flip-card').forEach(card => {
+                card.addEventListener('click', () => {
+                    card.classList.toggle('is-flipped');
+                    musicBox.playCardFlip();
+                });
+            });
+
+            // المرحلة 3 -> المرحلة 4
+            document.getElementById('btn-to-stage-4').addEventListener('click', () => {
+                musicBox.playMagicChord();
+                switchStage(4);
+            });
+
+            // مقياس شحن القلب بالضغط المستمر في المرحلة 4
+            const holdBtn = document.getElementById('btn-hold-charge');
+            const ring = document.getElementById('charge-ring');
+            const percentLabel = document.getElementById('charge-percent');
+            const heartIcon = document.getElementById('charge-heart-icon');
+            const circumference = 326.7;
+            let chargeVal = 0;
+            let chargeInterval = null;
+            let completedCharge = false;
+
+            function startCharging(e) {
+                if (e.cancelable) e.preventDefault();
+                if (completedCharge) return;
+
+                clearInterval(chargeInterval);
+                chargeInterval = setInterval(() => {
+                    chargeVal = Math.min(100, chargeVal + 2);
+                    const offset = circumference - (chargeVal / 100) * circumference;
+                    ring.style.strokeDashoffset = offset;
+                    percentLabel.textContent = chargeVal;
+                    heartIcon.style.transform = `scale(${1 + (chargeVal / 220)})`;
+
+                    if (chargeVal % 8 === 0) {
+                        musicBox.playChargeTick(chargeVal);
+                    }
+
+                    if (chargeVal >= 100 && !completedCharge) {
+                        completedCharge = true;
+                        clearInterval(chargeInterval);
+                        musicBox.playGrandFinale();
+                        switchStage(5);
+
+                        // إطلاق 3 دفعات ألعاب نارية متتالية في الذروة
+                        setTimeout(() => launchFireworkBurst(cw * 0.3, ch * 0.35), 350);
+                        setTimeout(() => launchFireworkBurst(cw * 0.7, ch * 0.35), 650);
+                        setTimeout(() => launchFireworkBurst(cw * 0.5, ch * 0.25), 950);
+                    }
+                }, 35);
+            }
+
+            function stopCharging() {
+                if (completedCharge) return;
+                clearInterval(chargeInterval);
+                chargeInterval = setInterval(() => {
+                    if (chargeVal <= 0) {
+                        clearInterval(chargeInterval);
+                        return;
+                    }
+                    chargeVal = Math.max(0, chargeVal - 2);
+                    const offset = circumference - (chargeVal / 100) * circumference;
+                    ring.style.strokeDashoffset = offset;
+                    percentLabel.textContent = chargeVal;
+                    heartIcon.style.transform = `scale(${1 + (chargeVal / 220)})`;
+                }, 30);
+            }
+
+            holdBtn.addEventListener('mousedown', startCharging);
+            window.addEventListener('mouseup', stopCharging);
+            holdBtn.addEventListener('touchstart', startCharging, { passive: false });
+            window.addEventListener('touchend', stopCharging);
+
+            // المرحلة 5: زر "ابعتي قلوب"
+            let sentHearts = 0;
+            const launchHeartsBtn = document.getElementById('btn-launch-hearts');
+            const heartsPill = document.getElementById('hearts-counter-pill');
+
+            launchHeartsBtn.addEventListener('click', () => {
+                musicBox.playHeartPop();
+                sentHearts++;
+                heartsPill.textContent = sentHearts;
+
+                const icons = ['❤️', '💖', '💕', '💗', '💓', '✨'];
+                const rect = launchHeartsBtn.getBoundingClientRect();
+                const cx = rect.left + rect.width / 2;
+                const cy = rect.top;
+
+                for (let i = 0; i < 7; i++) {
+                    const span = document.createElement('span');
+                    span.className = 'click-burst-heart text-2xl sm:text-3xl';
+                    span.textContent = icons[Math.floor(Math.random() * icons.length)];
+                    span.style.left = `${cx + (Math.random() - 0.5) * 150}px`;
+                    span.style.top = `${cy - 8}px`;
+                    span.style.animationDuration = `${1.3 + Math.random() * 0.7}s`;
+                    document.body.appendChild(span);
+                    setTimeout(() => span.remove(), 2100);
+                }
+
+                if (sentHearts % 4 === 0) {
+                    launchFireworkBurst(Math.random() * cw * 0.6 + cw * 0.2, ch * 0.35);
+                }
+            });
+
+            // زر إعادة التجربة من الأول
+            document.getElementById('btn-replay').addEventListener('click', () => {
+                musicBox.playMagicChord();
+                // إعادة تهيئة الظرف
+                btnSeal.classList.remove('cracked');
+                sealedView.classList.remove('hidden');
+                letterView.classList.add('hidden');
+                document.getElementById('btn-to-stage-3').classList.add('opacity-0', 'pointer-events-none');
+
+                // إعادة تهيئة الكروت
+                document.querySelectorAll('.flip-card').forEach(c => c.classList.remove('is-flipped'));
+
+                // إعادة تهيئة مقياس الشحن
+                completedCharge = false;
+                chargeVal = 0;
+                ring.style.strokeDashoffset = circumference;
+                percentLabel.textContent = '0';
+                heartIcon.style.transform = 'scale(1)';
+
+                switchStage(1);
+            });
+        };
+    </script>
+</body>
+</html>
